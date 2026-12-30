@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens",
+  "description": "AI-powered civic issue reporting platform for citizens to photograph, locate, report, and track municipal infrastructure problems.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
